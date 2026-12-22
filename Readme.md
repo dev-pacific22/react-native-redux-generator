@@ -1,4 +1,4 @@
-# React Native Redux Generator
+# React Native Redux Generator (Archived)
 
 React Native Redux generator is a tool to complete the initial setup for your react-native app without writing the complete boilerplate code to start your app.
 
